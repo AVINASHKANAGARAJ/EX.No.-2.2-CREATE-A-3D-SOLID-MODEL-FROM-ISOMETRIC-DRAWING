@@ -55,9 +55,11 @@ STEP 4: Extrude the sketch in the XY plane
 
 STEP 5: Start the sketch command
 Choose Sketch > Create Sketch to begin a new sketch.
+
 STEP 6: Select the sketch plane
 Pick the top face of the 3D block as the sketch plane, so that the new sketch is drawn directly
 on the face of the extruded base.
+
 STEP 7: Create a rectangle
 1. Choose Sketch > Rectangle > Center Rectangle.
 2. Move the cursor over the origin (center) of the sketch; it snaps to that location.
@@ -65,12 +67,14 @@ STEP 7: Create a rectangle
 4. Press Tab and set the width to 40 mm and the height to 10 mm.
 5. Click again to place the rectangle.
 6. Click Finish Sketch to complete the profile.
+
 STEP 8: Extrude the rectangle
 1. Activate the Extrude command.
 2. Pick the rectangle sketch.
 3. Drag the extrude arrow to set the distance.
 4. Enter a distance of 32 mm.
 5. Press ENTER to confirm. The rectangle rises into a solid block above the base.
+
 STEP 9: Create a triangle
 1. Choose Sketch > Triangle > Center Triangle.
 2. Move the cursor over the origin (center) of the sketch; it snaps to that location.
@@ -78,6 +82,7 @@ STEP 9: Create a triangle
 4. Press Tab and set the width to 32 mm and the height to 12 mm.
 5. Click again to place the triangle.
 6. Click Finish Sketch to complete the profile.
+
 STEP 10: Extrude the triangle
 1. Activate the Extrude command.
 2. Pick the triangle sketch.
@@ -85,6 +90,7 @@ STEP 10: Extrude the triangle
 4. Select the Both Directions (symmetric) option and enter 6 mm, so the triangle extends
 equally on either side of the sketch plane.
 5. Press ENTER to confirm the value.
+
 STEP 11: Create a pentagon
 1. Choose Sketch > Polygon > Circumscribed Polygon.
 2. Move the cursor over the origin (center) of the sketch; it snaps to that location.
@@ -92,12 +98,14 @@ STEP 11: Create a pentagon
 4. Press Tab, set the width to 40 mm and the height to 30 mm, and choose 3 sides.
 5. Click again to place the polygon.
 6. Click Finish Sketch to complete the profile.
+
 STEP 12: Extrude the pentagon
 1. Activate the Extrude command.
 2. Pick the pentagon sketch.
 3. Drag the extrude arrow to set the distance.
 4. Enter a distance of 10 mm.
 5. Press ENTER to confirm the value.
+
 STEP 13: Create a circle
 1. Choose Sketch > Circle > Center Circle.
 2. Move the cursor over the origin at the end side of the pentagon; it snaps to that location.
@@ -105,6 +113,7 @@ STEP 13: Create a circle
 4. Press Tab and enter diameters of 30 mm (outer) and 20 mm (inner).
 5. Click again to place the circle.
 6. Click Finish Sketch to complete the profile.
+   
 STEP 14: Extrude the circle
 1. Activate the Extrude command.
 2. Pick the circle sketch.
@@ -117,7 +126,8 @@ STEP 14: Extrude the circle
 ![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
 
 Output:
-![Uploading image.png…]()
+<img width="736" height="582" alt="image" src="https://github.com/user-attachments/assets/70fbbc31-fcb7-4de4-a423-d6387e92e65e" />
+
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
